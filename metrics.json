@@ -1,0 +1,1025 @@
+{
+  "data": {
+    "n_users": 5630,
+    "n_features": 17,
+    "n_churned": 948,
+    "churn_rate": 16.84,
+    "retain_rate": 83.16,
+    "n_missing_fields": 7,
+    "missing": {
+      "注册时长": {
+        "n_missing": 264,
+        "pct_missing": 4.69
+      },
+      "仓库到家距离": {
+        "n_missing": 251,
+        "pct_missing": 4.46
+      },
+      "APP使用时长": {
+        "n_missing": 255,
+        "pct_missing": 4.53
+      },
+      "订单数": {
+        "n_missing": 258,
+        "pct_missing": 4.58
+      },
+      "订单金额增长": {
+        "n_missing": 265,
+        "pct_missing": 4.71
+      },
+      "距上次下单天数": {
+        "n_missing": 307,
+        "pct_missing": 5.45
+      },
+      "优惠券使用次数": {
+        "n_missing": 256,
+        "pct_missing": 4.55
+      }
+    },
+    "missing_churn": {
+      "注册时长": {
+        "churn_rate_missing": 30.68,
+        "n_missing": 264,
+        "churn_rate_not_missing": 16.16,
+        "n_not_missing": 5366
+      },
+      "仓库到家距离": {
+        "churn_rate_missing": 33.47,
+        "n_missing": 251,
+        "churn_rate_not_missing": 16.06,
+        "n_not_missing": 5379
+      },
+      "APP使用时长": {
+        "churn_rate_missing": 22.75,
+        "n_missing": 255,
+        "churn_rate_not_missing": 16.56,
+        "n_not_missing": 5375
+      },
+      "订单数": {
+        "churn_rate_missing": 6.98,
+        "n_missing": 258,
+        "churn_rate_not_missing": 17.31,
+        "n_not_missing": 5372
+      },
+      "订单金额增长": {
+        "churn_rate_missing": 5.28,
+        "n_missing": 265,
+        "churn_rate_not_missing": 17.41,
+        "n_not_missing": 5365
+      },
+      "距上次下单天数": {
+        "churn_rate_missing": 17.59,
+        "n_missing": 307,
+        "churn_rate_not_missing": 16.8,
+        "n_not_missing": 5323
+      },
+      "优惠券使用次数": {
+        "churn_rate_missing": 3.12,
+        "n_missing": 256,
+        "churn_rate_not_missing": 17.49,
+        "n_not_missing": 5374
+      }
+    }
+  },
+  "eda": {
+    "n_users": 5630,
+    "n_features": 17,
+    "n_churned": 948,
+    "churn_rate": 16.84,
+    "retain_rate": 83.16,
+    "tenure_bins": {
+      "0-2月": {
+        "n": 857,
+        "churned": 363,
+        "churn_rate": 42.36
+      },
+      "3-4月": {
+        "n": 906,
+        "churned": 310,
+        "churn_rate": 34.22
+      },
+      "5-8月": {
+        "n": 871,
+        "churned": 56,
+        "churn_rate": 6.43
+      },
+      "9-12月": {
+        "n": 887,
+        "churned": 110,
+        "churn_rate": 12.4
+      },
+      "13-24月": {
+        "n": 1680,
+        "churned": 109,
+        "churn_rate": 6.49
+      },
+      "24月+": {
+        "n": 429,
+        "churned": 0,
+        "churn_rate": 0.0
+      }
+    },
+    "tenure_lt1m": {
+      "n": 0,
+      "churn_rate": NaN
+    },
+    "tenure_1_3m": {
+      "n": 1560,
+      "churn_rate": 41.86
+    },
+    "tenure_lt4m": {
+      "n": 1560,
+      "churn_rate": 41.86
+    },
+    "tenure_ge24m": {
+      "n": 504,
+      "churned": 0,
+      "churn_rate": 0.0
+    },
+    "tenure_corr_with_churn": -0.316,
+    "group_rates": {
+      "婚姻状态": {
+        "Divorced": {
+          "n": 848,
+          "churn_rate": 14.62
+        },
+        "Married": {
+          "n": 2986,
+          "churn_rate": 11.52
+        },
+        "Single": {
+          "n": 1796,
+          "churn_rate": 26.73
+        }
+      },
+      "年龄段": {
+        "1": {
+          "n": 235,
+          "churn_rate": 9.36
+        },
+        "2": {
+          "n": 276,
+          "churn_rate": 9.42
+        },
+        "3": {
+          "n": 1699,
+          "churn_rate": 14.95
+        },
+        "4": {
+          "n": 2377,
+          "churn_rate": 16.49
+        },
+        "5": {
+          "n": 881,
+          "churn_rate": 22.47
+        },
+        "6": {
+          "n": 162,
+          "churn_rate": 34.57
+        }
+      },
+      "城市等级": {
+        "1": {
+          "n": 3666,
+          "churn_rate": 14.51
+        },
+        "2": {
+          "n": 242,
+          "churn_rate": 19.83
+        },
+        "3": {
+          "n": 1722,
+          "churn_rate": 21.37
+        }
+      },
+      "性别": {
+        "Female": {
+          "n": 2246,
+          "churn_rate": 15.49
+        },
+        "Male": {
+          "n": 3384,
+          "churn_rate": 17.73
+        }
+      },
+      "偏好品类": {
+        "Fashion": {
+          "n": 826,
+          "churn_rate": 15.5
+        },
+        "Grocery": {
+          "n": 410,
+          "churn_rate": 4.88
+        },
+        "Household": {
+          "n": 809,
+          "churn_rate": 27.19
+        },
+        "Laptop & Accessory": {
+          "n": 2050,
+          "churn_rate": 10.24
+        },
+        "Mobile Phone": {
+          "n": 1271,
+          "churn_rate": 27.54
+        },
+        "Others": {
+          "n": 264,
+          "churn_rate": 7.58
+        }
+      },
+      "偏好登录设备": {
+        "Mobile Phone": {
+          "n": 2765,
+          "churn_rate": 12.59
+        },
+        "Pad": {
+          "n": 1634,
+          "churn_rate": 19.83
+        },
+        "Phone": {
+          "n": 1231,
+          "churn_rate": 22.42
+        }
+      },
+      "满意度评分": {
+        "1": {
+          "n": 1164,
+          "churn_rate": 11.51
+        },
+        "2": {
+          "n": 586,
+          "churn_rate": 12.63
+        },
+        "3": {
+          "n": 1698,
+          "churn_rate": 17.2
+        },
+        "4": {
+          "n": 1074,
+          "churn_rate": 17.13
+        },
+        "5": {
+          "n": 1108,
+          "churn_rate": 23.83
+        }
+      },
+      "投诉": {
+        "0": {
+          "n": 4026,
+          "churn_rate": 10.93
+        },
+        "1": {
+          "n": 1604,
+          "churn_rate": 31.67
+        }
+      }
+    },
+    "complain_ratio": 2.898,
+    "complain_corr": 0.25,
+    "behavior_means": {
+      "APP使用时长": {
+        "mean_not_churn": 2.93,
+        "mean_churn": 2.96
+      },
+      "订单数": {
+        "mean_not_churn": 2.89,
+        "mean_churn": 2.77
+      },
+      "距上次下单天数": {
+        "mean_not_churn": 4.71,
+        "mean_churn": 3.22
+      },
+      "关注主播数": {
+        "mean_not_churn": 4.16,
+        "mean_churn": 4.47
+      },
+      "优惠券使用次数": {
+        "mean_not_churn": 1.67,
+        "mean_churn": 1.7
+      },
+      "折扣金额": {
+        "mean_not_churn": 180.64,
+        "mean_churn": 160.37
+      },
+      "仓库到家距离": {
+        "mean_not_churn": 15.31,
+        "mean_churn": 16.86
+      },
+      "订单金额增长": {
+        "mean_not_churn": 15.69,
+        "mean_churn": 15.62
+      }
+    },
+    "corr_with_churn": {
+      "注册时长": -0.316,
+      "投诉": 0.25,
+      "距上次下单天数": -0.156,
+      "折扣金额": -0.154,
+      "年龄段": 0.108,
+      "满意度评分": 0.105,
+      "城市等级": 0.085,
+      "仓库到家距离": 0.07,
+      "关注主播数": 0.044,
+      "APP使用时长": 0.019,
+      "订单数": -0.015,
+      "优惠券使用次数": 0.007,
+      "订单金额增长": -0.007
+    },
+    "max_abs_feature_corr": 0.59
+  },
+  "tests": {
+    "n_tests": 17,
+    "n_significant_raw": 13,
+    "n_significant_fdr": 13,
+    "not_significant": [
+      "APP使用时长",
+      "订单数",
+      "优惠券使用次数",
+      "订单金额增长"
+    ],
+    "tests": [
+      {
+        "variable": "投诉",
+        "test": "chi2",
+        "stat": 350.925,
+        "p": 2.6644609654641377e-78,
+        "q_fdr": 2.2647918206445173e-77,
+        "significant_raw": true,
+        "significant_fdr": true
+      },
+      {
+        "variable": "年龄段",
+        "test": "chi2",
+        "stat": 81.109,
+        "p": 4.918442967906057e-16,
+        "q_fdr": 1.045169130680037e-15,
+        "significant_raw": true,
+        "significant_fdr": true
+      },
+      {
+        "variable": "性别",
+        "test": "chi2",
+        "stat": 4.663,
+        "p": 0.03082094033489009,
+        "q_fdr": 0.040304306591779346,
+        "significant_raw": true,
+        "significant_fdr": true
+      },
+      {
+        "variable": "婚姻状态",
+        "test": "chi2",
+        "stat": 188.671,
+        "p": 1.073011277910542e-41,
+        "q_fdr": 3.6482383448958427e-41,
+        "significant_raw": true,
+        "significant_fdr": true
+      },
+      {
+        "variable": "城市等级",
+        "test": "chi2",
+        "stat": 40.982,
+        "p": 1.2612000812079956e-09,
+        "q_fdr": 2.1440401380535925e-09,
+        "significant_raw": true,
+        "significant_fdr": true
+      },
+      {
+        "variable": "偏好品类",
+        "test": "chi2",
+        "stat": 288.639,
+        "p": 2.7708325346337454e-60,
+        "q_fdr": 1.5701384362924555e-59,
+        "significant_raw": true,
+        "significant_fdr": true
+      },
+      {
+        "variable": "偏好登录设备",
+        "test": "chi2",
+        "stat": 73.537,
+        "p": 1.0756922373255215e-16,
+        "q_fdr": 2.612395433504838e-16,
+        "significant_raw": true,
+        "significant_fdr": true
+      },
+      {
+        "variable": "满意度评分",
+        "test": "chi2",
+        "stat": 69.865,
+        "p": 2.4233349782737515e-14,
+        "q_fdr": 4.577410514517086e-14,
+        "significant_raw": true,
+        "significant_fdr": true
+      },
+      {
+        "variable": "注册时长",
+        "test": "mannwhitneyu",
+        "stat": 3453796.5,
+        "p": 5.057740604384884e-162,
+        "q_fdr": 8.598159027454303e-161,
+        "significant_raw": true,
+        "significant_fdr": true
+      },
+      {
+        "variable": "APP使用时长",
+        "test": "mannwhitneyu",
+        "stat": 2167074.0,
+        "p": 0.20945943456720229,
+        "q_fdr": 0.2373873591761626,
+        "significant_raw": false,
+        "significant_fdr": false
+      },
+      {
+        "variable": "订单数",
+        "test": "mannwhitneyu",
+        "stat": 2233569.0,
+        "p": 0.744281288665046,
+        "q_fdr": 0.744281288665046,
+        "significant_raw": false,
+        "significant_fdr": false
+      },
+      {
+        "variable": "仓库到家距离",
+        "test": "mannwhitneyu",
+        "stat": 1946192.5,
+        "p": 2.040863948002307e-09,
+        "q_fdr": 3.1540624650944747e-09,
+        "significant_raw": true,
+        "significant_fdr": true
+      },
+      {
+        "variable": "折扣金额",
+        "test": "mannwhitneyu",
+        "stat": 2810031.0,
+        "p": 2.518463732518876e-38,
+        "q_fdr": 7.135647242136816e-38,
+        "significant_raw": true,
+        "significant_fdr": true
+      },
+      {
+        "variable": "优惠券使用次数",
+        "test": "mannwhitneyu",
+        "stat": 2186069.5,
+        "p": 0.44912884863515357,
+        "q_fdr": 0.47719940167485064,
+        "significant_raw": false,
+        "significant_fdr": false
+      },
+      {
+        "variable": "订单金额增长",
+        "test": "mannwhitneyu",
+        "stat": 2292973.0,
+        "p": 0.1043907990290318,
+        "q_fdr": 0.12676025596382431,
+        "significant_raw": false,
+        "significant_fdr": false
+      },
+      {
+        "variable": "距上次下单天数",
+        "test": "mannwhitneyu",
+        "stat": 2831473.0,
+        "p": 1.0705551696225017e-41,
+        "q_fdr": 3.6482383448958427e-41,
+        "significant_raw": true,
+        "significant_fdr": true
+      },
+      {
+        "variable": "关注主播数",
+        "test": "mannwhitneyu",
+        "stat": 2121979.5,
+        "p": 0.03049724563723119,
+        "q_fdr": 0.040304306591779346,
+        "significant_raw": true,
+        "significant_fdr": true
+      }
+    ]
+  },
+  "risk_score": {
+    "score_min": 0,
+    "score_max": 9,
+    "distribution": {
+      "0": {
+        "n": 949,
+        "churned": 38,
+        "churn_rate": 4.0
+      },
+      "1": {
+        "n": 900,
+        "churned": 24,
+        "churn_rate": 2.67
+      },
+      "2": {
+        "n": 1278,
+        "churned": 86,
+        "churn_rate": 6.73
+      },
+      "3": {
+        "n": 851,
+        "churned": 116,
+        "churn_rate": 13.63
+      },
+      "4": {
+        "n": 729,
+        "churned": 173,
+        "churn_rate": 23.73
+      },
+      "5": {
+        "n": 497,
+        "churned": 203,
+        "churn_rate": 40.85
+      },
+      "6": {
+        "n": 226,
+        "churned": 147,
+        "churn_rate": 65.04
+      },
+      "7": {
+        "n": 148,
+        "churned": 113,
+        "churn_rate": 76.35
+      },
+      "8": {
+        "n": 46,
+        "churned": 42,
+        "churn_rate": 91.3
+      },
+      "9": {
+        "n": 6,
+        "churned": 6,
+        "churn_rate": 100.0
+      }
+    },
+    "tiers": {
+      "中风险": {
+        "n": 2077,
+        "churned": 492,
+        "churn_rate": 23.69
+      },
+      "低风险": {
+        "n": 3127,
+        "churned": 148,
+        "churn_rate": 4.73
+      },
+      "高风险": {
+        "n": 426,
+        "churned": 308,
+        "churn_rate": 72.3
+      }
+    }
+  },
+  "model": {
+    "metrics": {
+      "lr": {
+        "auc_test": 0.8763,
+        "brier_test": 0.1482,
+        "acc_05": 0.7877,
+        "balanced_acc_05": 0.8136,
+        "precision_03": 0.3295,
+        "recall_03": 0.9158,
+        "f1_03": 0.4847,
+        "n_alert_03": 528,
+        "tp_03": 174,
+        "fp_03": 354,
+        "fn_03": 16,
+        "tn_03": 582,
+        "precision_05": 0.4343,
+        "recall_05": 0.8526,
+        "f1_05": 0.5755,
+        "n_alert_05": 373,
+        "tp_05": 162,
+        "fp_05": 211,
+        "recall_06": 0.7737,
+        "f1_06": 0.5988,
+        "n_alert_06": 301,
+        "tp_06": 147,
+        "fp_06": 154,
+        "cv_auc_mean": 0.8824,
+        "cv_auc_std": 0.0154
+      },
+      "rf": {
+        "auc_test": 0.8928,
+        "brier_test": 0.141,
+        "acc_05": 0.8393,
+        "balanced_acc_05": 0.8446,
+        "precision_03": 0.2798,
+        "recall_03": 0.9263,
+        "f1_03": 0.4298,
+        "n_alert_03": 629,
+        "tp_03": 176,
+        "fp_03": 453,
+        "fn_03": 14,
+        "tn_03": 483,
+        "precision_05": 0.5143,
+        "recall_05": 0.8526,
+        "f1_05": 0.6416,
+        "n_alert_05": 315,
+        "tp_05": 162,
+        "fp_05": 153,
+        "recall_06": 0.7053,
+        "f1_06": 0.6734,
+        "n_alert_06": 208,
+        "tp_06": 134,
+        "fp_06": 74,
+        "cv_auc_mean": 0.8899,
+        "cv_auc_std": 0.0152
+      },
+      "xgb": {
+        "auc_test": 0.8632,
+        "brier_test": 0.1645,
+        "acc_05": 0.7922,
+        "balanced_acc_05": 0.7722,
+        "precision_03": 0.2584,
+        "recall_03": 0.9263,
+        "f1_03": 0.4041,
+        "n_alert_03": 681,
+        "tp_03": 176,
+        "fp_03": 505,
+        "fn_03": 14,
+        "tn_03": 431,
+        "precision_05": 0.4325,
+        "recall_05": 0.7421,
+        "f1_05": 0.5465,
+        "n_alert_05": 326,
+        "tp_05": 141,
+        "fp_05": 185,
+        "recall_06": 0.6632,
+        "f1_06": 0.6131,
+        "n_alert_06": 221,
+        "tp_06": 126,
+        "fp_06": 95,
+        "cv_auc_mean": 0.8578,
+        "cv_auc_std": 0.0229
+      }
+    },
+    "n_train": 4504,
+    "n_test": 1126,
+    "test_churn_rate": 16.87,
+    "features": [
+      "注册时长",
+      "城市等级",
+      "仓库到家距离",
+      "年龄段",
+      "APP使用时长",
+      "订单数",
+      "订单金额增长",
+      "距上次下单天数",
+      "关注主播数",
+      "满意度评分",
+      "投诉",
+      "优惠券使用次数",
+      "折扣金额",
+      "婚姻状态_Married",
+      "婚姻状态_Single",
+      "性别_Male",
+      "偏好品类_Grocery",
+      "偏好品类_Household",
+      "偏好品类_Laptop & Accessory",
+      "偏好品类_Mobile Phone",
+      "偏好品类_Others",
+      "偏好登录设备_Pad",
+      "偏好登录设备_Phone"
+    ],
+    "n_features_model": 23,
+    "scale_pos_weight": 4.94,
+    "cv_scope": "训练集内 5 折分层交叉验证"
+  },
+  "threshold": {
+    "rows": [
+      {
+        "threshold": 0.1,
+        "n_alert": 1126,
+        "precision": 0.1687,
+        "recall": 1.0,
+        "f1": 0.2888
+      },
+      {
+        "threshold": 0.15,
+        "n_alert": 1126,
+        "precision": 0.1687,
+        "recall": 1.0,
+        "f1": 0.2888
+      },
+      {
+        "threshold": 0.2,
+        "n_alert": 1126,
+        "precision": 0.1687,
+        "recall": 1.0,
+        "f1": 0.2888
+      },
+      {
+        "threshold": 0.25,
+        "n_alert": 1092,
+        "precision": 0.174,
+        "recall": 1.0,
+        "f1": 0.2964
+      },
+      {
+        "threshold": 0.3,
+        "n_alert": 681,
+        "precision": 0.2584,
+        "recall": 0.9263,
+        "f1": 0.4041
+      },
+      {
+        "threshold": 0.35,
+        "n_alert": 577,
+        "precision": 0.2981,
+        "recall": 0.9053,
+        "f1": 0.4485
+      },
+      {
+        "threshold": 0.4,
+        "n_alert": 505,
+        "precision": 0.3366,
+        "recall": 0.8947,
+        "f1": 0.4892
+      },
+      {
+        "threshold": 0.45,
+        "n_alert": 370,
+        "precision": 0.427,
+        "recall": 0.8316,
+        "f1": 0.5643
+      },
+      {
+        "threshold": 0.5,
+        "n_alert": 326,
+        "precision": 0.4325,
+        "recall": 0.7421,
+        "f1": 0.5465
+      },
+      {
+        "threshold": 0.55,
+        "n_alert": 319,
+        "precision": 0.4357,
+        "recall": 0.7316,
+        "f1": 0.5462
+      },
+      {
+        "threshold": 0.6,
+        "n_alert": 221,
+        "precision": 0.5701,
+        "recall": 0.6632,
+        "f1": 0.6131
+      },
+      {
+        "threshold": 0.65,
+        "n_alert": 142,
+        "precision": 0.6761,
+        "recall": 0.5053,
+        "f1": 0.5783
+      },
+      {
+        "threshold": 0.7,
+        "n_alert": 107,
+        "precision": 0.6822,
+        "recall": 0.3842,
+        "f1": 0.4916
+      },
+      {
+        "threshold": 0.75,
+        "n_alert": 63,
+        "precision": 0.7937,
+        "recall": 0.2632,
+        "f1": 0.3953
+      },
+      {
+        "threshold": 0.8,
+        "n_alert": 6,
+        "precision": 1.0,
+        "recall": 0.0316,
+        "f1": 0.0612
+      },
+      {
+        "threshold": 0.85,
+        "n_alert": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      {
+        "threshold": 0.9,
+        "n_alert": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      {
+        "threshold": 0.95,
+        "n_alert": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    ],
+    "best_f1_threshold": 0.6,
+    "best_f1": 0.6131
+  },
+  "tier_in_sample": {
+    "低风险": {
+      "n": 2240,
+      "churned": 64,
+      "churn_rate": 2.86,
+      "mean_prob": 27.39
+    },
+    "中风险": {
+      "n": 1728,
+      "churned": 172,
+      "churn_rate": 9.95,
+      "mean_prob": 38.7
+    },
+    "高风险": {
+      "n": 1662,
+      "churned": 712,
+      "churn_rate": 42.84,
+      "mean_prob": 65.14
+    }
+  },
+  "tier_oof": {
+    "低风险": {
+      "n": 2116,
+      "churned": 67,
+      "churn_rate": 3.17,
+      "mean_prob": 27.36
+    },
+    "中风险": {
+      "n": 1834,
+      "churned": 163,
+      "churn_rate": 8.89,
+      "mean_prob": 38.12
+    },
+    "高风险": {
+      "n": 1680,
+      "churned": 718,
+      "churn_rate": 42.74,
+      "mean_prob": 64.82
+    }
+  },
+  "calibration": {
+    "actual_rate": 16.87,
+    "raw": {
+      "mean_pred": 42.04,
+      "brier": 0.1645,
+      "auc": 0.8632,
+      "recall_03": 0.9263,
+      "precision_03": 0.2584,
+      "n_alert_03": 681
+    },
+    "sigmoid": {
+      "mean_pred": 16.85,
+      "brier": 0.0951,
+      "auc": 0.8628,
+      "recall_03": 0.7158,
+      "precision_03": 0.5211,
+      "n_alert_03": 261
+    }
+  },
+  "duplicates": {
+    "n_rows": 5630,
+    "n_unique_feature_rows": 5072,
+    "n_dup_rows": 558,
+    "dup_share_pct": 9.91,
+    "max_group_size": 2,
+    "label_conflict_groups": 0
+  },
+  "complexity": {
+    "loose_params": {
+      "n_estimators": 200,
+      "max_depth": 6,
+      "learning_rate": 0.1,
+      "reg": null,
+      "train_auc": 1.0,
+      "test_auc": 0.9972,
+      "gap": -0.0028
+    },
+    "mid_params": {
+      "n_estimators": 100,
+      "max_depth": 3,
+      "learning_rate": 0.05,
+      "reg_alpha": 1,
+      "reg_lambda": 1,
+      "train_auc": 0.9335,
+      "test_auc": 0.9196,
+      "gap": -0.0139
+    },
+    "final_params": {
+      "n_estimators": 50,
+      "max_depth": 2,
+      "learning_rate": 0.03,
+      "reg_alpha": 2,
+      "reg_lambda": 2,
+      "min_child_weight": 5,
+      "train_auc": 0.8661,
+      "test_auc": 0.8632,
+      "gap": -0.0029
+    },
+    "dedup_test_auc": {
+      "n_rows": 5072,
+      "lr": 0.8702,
+      "rf": 0.8796,
+      "xgb_final": 0.8484,
+      "xgb_loose": 0.9809
+    }
+  },
+  "original_repro": {
+    "n_features": 21,
+    "hard_label_auc": 0.7334,
+    "prob_auc": 0.8788,
+    "accuracy": 0.881,
+    "balanced_accuracy": 0.7334,
+    "recall_05": 0.5105,
+    "precision_05": 0.7029
+  },
+  "old_user": {
+    "n": 504,
+    "actual_churn_rate": 0.0,
+    "mean_pred_prob": 28.93,
+    "n_flagged_high": 0,
+    "n_flagged_mid": 160,
+    "share_high_tier": 0.0
+  },
+  "shap": {
+    "ranking": [
+      {
+        "feature": "注册时长",
+        "mean_abs_shap": 0.6296,
+        "corr_value_shap": -0.681
+      },
+      {
+        "feature": "投诉",
+        "mean_abs_shap": 0.2861,
+        "corr_value_shap": 0.996
+      },
+      {
+        "feature": "折扣金额",
+        "mean_abs_shap": 0.0821,
+        "corr_value_shap": -0.505
+      },
+      {
+        "feature": "距上次下单天数",
+        "mean_abs_shap": 0.0674,
+        "corr_value_shap": -0.529
+      },
+      {
+        "feature": "婚姻状态_Single",
+        "mean_abs_shap": 0.0501,
+        "corr_value_shap": 0.948
+      },
+      {
+        "feature": "关注主播数",
+        "mean_abs_shap": 0.0316,
+        "corr_value_shap": 0.783
+      },
+      {
+        "feature": "城市等级",
+        "mean_abs_shap": 0.0302,
+        "corr_value_shap": 0.976
+      },
+      {
+        "feature": "偏好品类_Laptop & Accessory",
+        "mean_abs_shap": 0.0177,
+        "corr_value_shap": -0.897
+      },
+      {
+        "feature": "满意度评分",
+        "mean_abs_shap": 0.0126,
+        "corr_value_shap": 0.905
+      },
+      {
+        "feature": "婚姻状态_Married",
+        "mean_abs_shap": 0.0096,
+        "corr_value_shap": -0.968
+      },
+      {
+        "feature": "偏好品类_Mobile Phone",
+        "mean_abs_shap": 0.0029,
+        "corr_value_shap": null
+      },
+      {
+        "feature": "仓库到家距离",
+        "mean_abs_shap": 0.0,
+        "corr_value_shap": null
+      }
+    ]
+  },
+  "missing_flag_sensitivity": {
+    "auc_with_flags": 0.86,
+    "auc_without_flags": 0.8632,
+    "n_extra_features": 4
+  },
+  "ab": {
+    "baseline_retention": 70.0,
+    "treatment_retention": 75.0,
+    "delta_abs_pp": 5.0,
+    "delta_rel_pct": 7.14,
+    "n_per_group_abs_5pp": 1251,
+    "n_per_group_rel_5pct": 2597,
+    "sim_n_per_group": 1200,
+    "sim_chi2": 7.2748,
+    "sim_p": 0.006993,
+    "cohens_h": 0.1121,
+    "power_used": 0.8,
+    "alpha": 0.05,
+    "duration_days": 30
+  }
+}
